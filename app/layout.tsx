@@ -24,9 +24,9 @@ const displayFont = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "PizzaHub — Pizza Ordering & Delivery Platform",
+  title: "Bechedaw.com — Community Buy & Sell Marketplace",
   description:
-    "Order hot, fresh pizza from local pizzerias. Browse approved sellers, order in seconds, delivered to your door.",
+    "Buy and sell pre-loved electronics, furniture, vehicles, books and more from verified local sellers. Moderated listings, secure Stripe payments, community reviews.",
 };
 
 // Applies the persisted theme (or the system preference) before React

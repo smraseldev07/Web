@@ -6,7 +6,8 @@ import { NextRequest, NextResponse } from "next/server";
  * call is verified server-side). Here we only do a cheap cookie-presence
  * gate so signed-out visitors get redirected before rendering.
  */
-export function proxy(request: NextRequest) {
+export function proxy(_request: NextRequest) {
+  void _request;
   // const hasSessionCookie =
   //   request.cookies.has("better-auth.session_token") ||
   //   request.cookies.has("__Secure-better-auth.session_token");
