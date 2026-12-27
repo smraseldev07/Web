@@ -179,14 +179,21 @@ export interface Paged {
   totalPages: number;
 }
 
+/** Get a Better Auth JWT for the Express API. Returns null when signed out.
+ *  One retry guards against serverless cold starts after deployment: the
+ *  first token request can fail while the API instance wakes up, which
+ *  previously surfaced as a misleading "Please log in again." */
 export async function getAccessToken(): Promise<string | null> {
-  try {
-    const { data, error } = await authClient.token();
-    if (error || !data?.token) return null;
-    return data.token;
-  } catch {
-    return null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const { data, error } = await authClient.token();
+      if (!error && data?.token) return data.token;
+    } catch {
+      /* fall through to the single retry below */
+    }
+    if (attempt === 0) await new Promise((r) => setTimeout(r, 800));
   }
+  return null;
 }
 
 export class ApiError extends Error {
