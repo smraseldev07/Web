@@ -4,9 +4,10 @@ import React from "react";
 import { usePathname } from "next/navigation";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { AiAssistant } from "@/components/ai-assistant";
 
 /** Dashboard routes render their own sidebar chrome; every other route
- *  gets the public navbar + footer. */
+ *  gets the public navbar + footer + assistant widget. */
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isDashboard = pathname?.startsWith("/dashboard");
@@ -16,6 +17,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       <Navbar />
       {children}
       <Footer />
+      <AiAssistant />
     </>
   );
 }
