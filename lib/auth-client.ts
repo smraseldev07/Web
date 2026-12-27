@@ -1,8 +1,8 @@
 import { createAuthClient } from "better-auth/react";
 import { jwtClient } from "better-auth/client/plugins";
 
-// Better Auth now runs on the existing Express server (pizzahub-server),
-// not on a Next.js API route. NEXT_PUBLIC_API_URL is that server's base URL.
+// Better Auth runs on the Express server (app/, port 8000), not on a Next.js
+// API route. NEXT_PUBLIC_API_URL is that server's base URL.
 export const API_URL = (
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"
 ).replace(/\/$/, "");
@@ -15,7 +15,7 @@ export function describeAuthNetworkError(error: unknown): string | null {
     error instanceof TypeError ||
     (error instanceof Error && /failed to fetch|networkerror|load failed/i.test(error.message));
   if (!isNetworkFailure) return null;
-  return `Could not reach the server at ${API_URL}. Make sure the backend is running (pizzahub-server on port 8000), then try again.`;
+  return `Could not reach the server at ${API_URL}. Make sure the backend (app/ on port 8000) is running, then try again. You have not been signed out.`;
 }
 
 export const authClient = createAuthClient({
@@ -32,6 +32,7 @@ export type AppUser = {
   email: string;
   image?: string | null;
   role?: string;
+  sellerStatus?: string | null;
   premium?: boolean;
   [key: string]: unknown;
 };
