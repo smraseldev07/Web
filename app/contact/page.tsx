@@ -55,7 +55,7 @@ export default function ContactPage() {
       <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_1.4fr]">
         <div className="space-y-3">
           <Info icon={<MapPin className="size-5" />} title="Office" text="Dhaka, Bangladesh" />
-          <Info icon={<Mail className="size-5" />} title="Email" text="hello@bechedaw.com" />
+          <Info icon={<Mail className="size-5" />} title="Email" text="hello@bechabuy.com" />
           <Info icon={<Phone className="size-5" />} title="Phone" text="+880 1700-000000 (Sat–Thu, 10am–6pm)" />
         </div>
 

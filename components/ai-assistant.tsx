@@ -13,7 +13,7 @@ interface Msg {
 }
 
 const SUGGESTIONS = [
-  "What is Bechedaw.com?",
+  "What is BechaBuy?",
   "How do I sell an item?",
   "How do payments work?",
   "I need a used iPhone under 50000 in Dhaka",
@@ -24,7 +24,7 @@ export function AiAssistant() {
   const [messages, setMessages] = React.useState<Msg[]>([
     {
       role: "assistant",
-      text: "Hi! I'm Bechedaw Assistant 👋 Ask me how Bechedaw.com works, or tell me what you need — e.g. \"I need a used iPhone under 30,000 BDT in Dhaka\" — and I'll search real listings from our sellers.",
+      text: "Hi! I'm BechaBuy Assistant 👋 Ask me how BechaBuy works, or tell me what you need — e.g. \"I need a used iPhone under 30,000 BDT in Dhaka\" — and I'll search real listings from our sellers.",
     },
   ]);
   const [input, setInput] = React.useState("");
@@ -83,19 +83,19 @@ export function AiAssistant() {
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        aria-label={open ? "Close Bechedaw Assistant" : "Open Bechedaw Assistant"}
+        aria-label={open ? "Close BechaBuy Assistant" : "Open BechaBuy Assistant"}
         aria-expanded={open}
         className="fixed bottom-4 right-4 z-50 inline-flex h-12 items-center gap-2 rounded-full bg-emerald-700 px-4 text-sm font-bold text-white shadow-lg ring-1 ring-black/10 transition hover:bg-emerald-800 sm:bottom-6 sm:right-6"
       >
         {open ? <X className="size-5" /> : <Bot className="size-5" />}
-        <span className="hidden sm:inline">{open ? "Close chat" : "Bechedaw Assistant"}</span>
+        <span className="hidden sm:inline">{open ? "Close chat" : "BechaBuy Assistant"}</span>
         <span className="sm:hidden">{open ? "Close" : "Assistant"}</span>
       </button>
 
       {open ? (
         <div
           role="dialog"
-          aria-label="Bechedaw Assistant chat"
+          aria-label="BechaBuy Assistant chat"
           onKeyDown={(e) => {
             if (e.key === "Escape") setOpen(false);
           }}
@@ -107,10 +107,10 @@ export function AiAssistant() {
               <Bot className="size-5" />
             </span>
             <div className="min-w-0 flex-1">
-              <p className="font-display text-sm font-extrabold leading-tight">Bechedaw Assistant</p>
+              <p className="font-display text-sm font-extrabold leading-tight">BechaBuy Assistant</p>
               <p className="flex items-center gap-1.5 text-[11px] text-emerald-100/90">
                 <span className="size-1.5 rounded-full bg-emerald-300" aria-hidden />
-                Online · answers from Bechedaw.com &amp; real listings
+                Online · answers from BechaBuy &amp; real listings
               </p>
             </div>
             <button
@@ -218,8 +218,8 @@ export function AiAssistant() {
                 ref={inputRef}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask about Bechedaw, or describe what you need…"
-                aria-label="Message Bechedaw Assistant"
+                placeholder="Ask about BechaBuy, or describe what you need…"
+                aria-label="Message BechaBuy Assistant"
                 className="h-11 min-w-0 flex-1 rounded-full border border-border bg-background px-4 text-sm outline-none placeholder:text-muted-foreground focus:border-emerald-600 focus:ring-3 focus:ring-emerald-600/20"
               />
               <button
@@ -232,7 +232,7 @@ export function AiAssistant() {
               </button>
             </form>
             <p className="pt-2 text-center text-[10px] leading-tight text-muted-foreground">
-              Bechedaw Assistant only recommends real, approved listings — never invented products or prices.
+              BechaBuy Assistant only recommends real, approved listings — never invented products or prices.
             </p>
           </div>
         </div>

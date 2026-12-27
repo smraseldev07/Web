@@ -20,7 +20,7 @@ export function Logo({ dark = false }: { dark?: boolean }) {
         <Store className="size-5" />
       </span>
       <span className={`font-display text-lg font-extrabold tracking-tight ${dark ? "text-white" : "text-foreground"}`}>
-        Bechedaw<span className="text-emerald-700 dark:text-emerald-400">.com</span>
+        Becha<span className="text-emerald-700 dark:text-emerald-400">Buy</span>
       </span>
     </span>
   );
@@ -60,7 +60,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-card/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <Link href="/" aria-label="Bechedaw.com home">
+        <Link href="/" aria-label="BechaBuy home">
           <Logo />
         </Link>
 

@@ -24,7 +24,7 @@ const displayFont = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Bechedaw.com — Community Buy & Sell Marketplace",
+  title: "BechaBuy — Community Buy & Sell Marketplace",
   description:
     "Buy and sell pre-loved electronics, furniture, vehicles, books and more from verified local sellers. Moderated listings, secure Stripe payments, community reviews.",
 };

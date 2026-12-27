@@ -103,7 +103,7 @@ export default function SignupPage() {
       toast(
         role === "seller"
           ? "Account created as a pending seller. An admin must approve you before you can list products."
-          : "Account created. Welcome to Bechedaw.com!"
+          : "Account created. Welcome to BechaBuy!"
       );
       const me = await fetchMe();
       router.push(dashboardPathForRole(me?.role || role));

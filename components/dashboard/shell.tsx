@@ -148,7 +148,7 @@ export function DashboardShell({
   const sidebarContent = (
     <div className="flex h-full flex-col">
       <div className="flex items-center gap-2.5 border-b border-border px-5 py-4">
-        <Link href="/" aria-label="Bechedaw.com home">
+        <Link href="/" aria-label="BechaBuy home">
           <Logo />
         </Link>
         <button type="button" aria-label="Close menu" onClick={() => setMobileOpen(false)} className="ml-auto rounded-lg p-1.5 text-muted-foreground hover:bg-muted lg:hidden">

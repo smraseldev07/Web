@@ -52,7 +52,7 @@ function LoginInner() {
         setSubmitError(error.message ?? "Could not sign in. Try again.");
         return;
       }
-      toast("Welcome back to Bechedaw.com.");
+      toast("Welcome back to BechaBuy.");
       await goToDashboard();
     } catch (e) {
       setSubmitError(

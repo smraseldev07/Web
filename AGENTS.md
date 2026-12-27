@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Bechedaw.com (web/)
+# BechaBuy (web/)
 
-This client is the **Bechedaw.com — Community Buy & Sell Marketplace** frontend
+This client is the **BechaBuy — Community Buy & Sell Marketplace** frontend
 (converted from the earlier PizzaHub/AidCircle apps). Full documentation:
 `../README.md`. Backend lives in `../app/` (Express on port 8000).
 

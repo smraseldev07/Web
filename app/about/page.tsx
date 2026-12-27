@@ -4,9 +4,9 @@ import { Bot, CreditCard, ShieldCheck, Star, Users } from "lucide-react";
 export default function AboutPage() {
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground">About Bechedaw.com</h1>
+      <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground">About BechaBuy</h1>
       <p className="mt-4 leading-relaxed text-muted-foreground">
-        Bechedaw.com is a community buy &amp; sell marketplace for Bangladesh. It gives pre-loved
+        BechaBuy is a community buy &amp; sell marketplace for Bangladesh. It gives pre-loved
         electronics, furniture, vehicles, books, fashion and home appliances a second life —
         with verified sellers, moderated listings and secure payments, so buying second-hand
         feels safe and simple.
@@ -16,7 +16,7 @@ export default function AboutPage() {
         <Value icon={<ShieldCheck className="size-6" />} title="Trust first" text="Sellers apply with business details and ID documents; admins approve them before they can list." />
         <Value icon={<CreditCard className="size-6" />} title="Secure payments" text="Stripe Checkout with server-side verification — prices always come from the listing database." />
         <Value icon={<Star className="size-6" />} title="Community reviews" text="Only delivered orders can be reviewed, once per order — ratings you can rely on." />
-        <Value icon={<Bot className="size-6" />} title="Helpful AI" text="Bechedaw Assistant recommends only real, available listings and explains conditions and prices." />
+        <Value icon={<Bot className="size-6" />} title="Helpful AI" text="BechaBuy Assistant recommends only real, available listings and explains conditions and prices." />
       </div>
 
       <section className="mt-12 rounded-3xl border border-border bg-card p-6 shadow-sm sm:p-8">
@@ -26,7 +26,7 @@ export default function AboutPage() {
         </div>
         <p className="mt-3 leading-relaxed text-muted-foreground">
           Students selling textbooks, families upgrading furniture, gamers trading consoles —
-          Bechedaw connects neighbours across Dhaka, Chattogram, Sylhet and beyond. Every
+          BechaBuy connects neighbours across Dhaka, Chattogram, Sylhet and beyond. Every
           listing is moderated, every payment is verified on the server, and every seller
           earns a public rating.
         </p>

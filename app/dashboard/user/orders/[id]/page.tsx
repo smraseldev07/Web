@@ -96,7 +96,7 @@ function Body() {
   function downloadReceipt() {
     if (!order) return;
     const lines = [
-      "Bechedaw.com — Payment Receipt",
+      "BechaBuy — Payment Receipt",
       "------------------------------",
       `Order ID: ${order.id}`,
       `Date: ${formatDate(order.createdAt)}`,
@@ -111,7 +111,7 @@ function Body() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `bechedaw-receipt-${order.id.slice(-6)}.txt`;
+    a.download = `bechabuy-receipt-${order.id.slice(-6)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   }

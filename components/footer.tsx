@@ -68,12 +68,12 @@ export function Footer() {
           <div className="max-w-sm">
             <Logo dark />
             <p className="mt-3 text-xs leading-5 text-emerald-100/60">
-              Bechedaw.com — Bangladesh&apos;s community buy &amp; sell marketplace. Pre-loved
+              BechaBuy — Bangladesh&apos;s community buy &amp; sell marketplace. Pre-loved
               electronics, furniture, vehicles and more from verified local sellers.
             </p>
             <div className="mt-4 space-y-1.5 text-xs text-emerald-100/70">
               <p className="flex items-center gap-2"><MapPin className="size-3.5" /> Dhaka, Bangladesh</p>
-              <p className="flex items-center gap-2"><Mail className="size-3.5" /> hello@bechedaw.com</p>
+              <p className="flex items-center gap-2"><Mail className="size-3.5" /> hello@bechabuy.com</p>
               <p className="flex items-center gap-2"><Phone className="size-3.5" /> +880 1700-000000</p>
             </div>
             <div className="mt-5 flex gap-2">
@@ -126,7 +126,7 @@ export function Footer() {
         </div>
         <div className="mt-10 border-t border-white/10 pt-5">
           <p className="text-[11px] text-emerald-100/45">
-            © {new Date().getFullYear()} Bechedaw.com — Buy &amp; sell preloved, locally. All listings are moderated by our team.
+            © {new Date().getFullYear()} BechaBuy — Buy &amp; sell preloved, locally. All listings are moderated by our team.
           </p>
         </div>
       </div>
